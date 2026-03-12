@@ -1,16 +1,43 @@
-# stream
+# Stream - A Video Streaming App
 
-A new Flutter project.
+Stream is a Flutter-based video streaming application for movies and series. It allows users to browse, stream, and download content.
+
+## Features
+
+*   Browse movies and series
+*   Stream video content
+*   Download videos for offline viewing
+*   State management with Riverpod
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+*   Flutter SDK
+*   Dart SDK
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1.  Clone the repo
+    ```sh
+    git clone <your-repo-url>
+    ```
+2.  Install packages
+    ```sh
+    flutter pub get
+    ```
+3.  Run the app
+    ```sh
+    flutter run
+    ```
+
+## Dependencies
+
+*   [flutter_riverpod](https://pub.dev/packages/flutter_riverpod)
+*   [video_player](https://pub.dev/packages/video_player)
+*   [chewie](https://pub.dev/packages/chewie)
+*   [dio](https://pub.dev/packages/dio)
+*   [path_provider](https://pub.dev/packages/path_provider)
+*   [permission_handler](https://pub.dev/packages/permission_handler)
+*   [shared_preferences](https://pub.dev/packages/shared_preferences)
+*   [lottie](https://pub.dev/packages/lottie)
