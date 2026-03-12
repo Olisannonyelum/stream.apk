@@ -1,0 +1,1 @@
+enum sendingFrom { fromMovie, fromSeries }
